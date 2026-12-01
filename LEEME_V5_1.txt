@@ -1,0 +1,7 @@
+MIS PODEROSAS — V5.1
+Descomprimí todo sobre la carpeta web. Incluye las 22 fotos de Mimi, los scripts y los estilos necesarios; también las páginas de entrada y Eri (sin personalizar todavía). No borres tus otros recursos.
+Abrí index.html con Live Server.
+Mimi: 8 recuerdos, 22 fotos en película y galería, antes/ahora, Scout, anime/Inuyasha, carta y regalo.
+Audio: todavía no hay archivos de audio reales. Para probar, usá Personalizar demo. Para activar permanentemente, editá assets/mia-config.js y descomentá las rutas de los MP3 cuando estén copiados. No hay que editar el motor.
+Para agregar fotos de Eri, prepará un ZIP con las fotos y, si podés, una breve descripción por etapa.
+Privacidad: las fotos son familiares; no publiques el sitio abiertamente sin autorización.

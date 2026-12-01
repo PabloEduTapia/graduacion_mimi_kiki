@@ -1,0 +1,1 @@
+Copiar carta-mia.mp3, cancion-mia.mp3 y fondo.mp3 cuando estén disponibles. Activar las rutas comentadas en index.html. También se pueden probar desde Personalizar demo. No se incluyen audios todavía.

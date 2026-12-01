@@ -1,0 +1,14 @@
+MIS PODEROSAS · EGRESADAS 2026
+
+Abrí la carpeta en VS Code y ejecutá index.html con Live Server.
+También se puede servir la carpeta completa desde un servidor web estático.
+
+Mimi: música de fondo y carta narrada con la grabación original procesada.
+Kiki: música de fondo y carta escrita; no hay grabación de Kiki todavía.
+El navegador puede bloquear el audio automático hasta el primer toque.
+Durante la narración, la música se atenúa y recupera su volumen al finalizar.
+El texto avanza proporcionalmente a la duración de la grabación (sin marcas manuales por párrafo).
+Controles flotantes: pausa, volumen y silencio de la música.
+
+Los MP3 están en assets/audio. Las fotos están en assets/fotos.
+Para editar cartas o audio: assets/mia-config.js y assets/erika-config.js.

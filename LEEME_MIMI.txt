@@ -1,0 +1,9 @@
+MIS PODEROSAS V4 — Capítulo Mimi
+
+Extraer el ZIP sobre la carpeta raíz de la versión 3, aceptar reemplazar index.html y conservar el resto de assets. Abrir con Live Server.
+
+Incluye 22 fotos originales sin repetir; orden narrativo aproximado, no fechas inventadas. La historia, película y galería muestran a Mimi por ahora; Erika conserva su contenido de ejemplo. Los recursos de las dos se integrarán después.
+
+La carta editable está en assets/mia-data.js, y hay una copia para grabar en CARTA_MIMI.txt. La canción y estilo están en SUNO_MIMI.txt. Los MP3 no están incluidos. Copiarlos a assets/audio y descomentar las rutas correspondientes en index.html. Para una prueba rápida, usar el panel Personalizar demo. La sincronización de voz es proporcional hasta disponer de la grabación real; la letra de canción no tiene tiempos inventados.
+
+Mantener las fotos en un alojamiento privado si se publica. El panel de prueba no guarda cambios al recargar.

@@ -1,0 +1,13 @@
+MIS PODEROSAS V5 — actualización sobre V4/V4.1
+
+Extraer este ZIP en la carpeta de la web existente, reemplazar index.html. Mantener assets/mia-data.js, assets/mia.js, assets/mia.css y assets/fotos/mia/ (22 fotos). No borrar los audios. Abrir index.html en Live Server.
+
+index.html: selector de las dos historias.
+mia.html: historia exclusiva de Mimi.
+erika.html: historia exclusiva de Eri, contenido provisional.
+assets/mia-config.js y assets/erika-config.js: textos, rutas, canciones y narraciones de cada una.
+assets/story-engine.js: interacciones compartidas.
+assets/worlds.css y assets/worlds.js: ambientaciones y flores de Ohana.
+
+Audio: descomentar las rutas correspondientes en cada archivo config al tener los MP3. El panel de prueba permite cargar archivos temporalmente. En la publicación cambiar demoMode a false en ambos config.
+Las páginas son separadas visualmente, no protegidas por contraseña; si se publica con fotos familiares usar un alojamiento privado.

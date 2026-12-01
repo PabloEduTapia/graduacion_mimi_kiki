@@ -1,0 +1,7 @@
+MIS PODEROSAS V6 — Copiar el contenido sobre la carpeta de la web y abrir index.html con Live Server. No borrar assets/audio si ya tiene audios.
+
+Mimi: 27 fotos, Kiki: 44 fotos. Orden aproximado, no se asignaron fechas a fotos no confirmadas. Las fotos de Kiki fueron convertidas a WebP para la web; las originales están en tu ZIP.
+
+Los audios están pendientes. Copiar MP3 a assets/audio y descomentar las rutas al final de assets/mia-config.js y assets/erika-config.js. Las cartas funcionan sin audio y tienen opción de leer todo. La sincronización automática es proporcional hasta contar con grabaciones reales.
+
+La selección de mundo no es autenticación. No publicar las fotos personales sin configurar acceso privado.
