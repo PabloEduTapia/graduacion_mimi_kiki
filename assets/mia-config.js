@@ -1,6 +1,6 @@
 /* Editá los textos y rutas de audio de este capítulo. */
 const CONFIG = {
-  "demoMode": true,
+  "demoMode": false,
   "hideEmptyAudio": true,
   "song": {
     "src": "assets/audio/fondo-mia.mp3",
