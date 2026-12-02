@@ -6,7 +6,7 @@
    setPhoto(slot,'assets/fotos/mia/'+filename);
  };
  const compare=[['01-en-mis-brazos.webp','Cuando eras chiquitita…'],['19-iglesia-actual.webp','Y ahora…']];
- compare.forEach(([filename,label],i)=>{const fig=node('figure');addPhoto(fig,filename,'mimiCompare'+i,label);fig.append(node('figcaption','',label));$('mimiCompare').append(fig);});
+ compare.forEach(([filename,label],i)=>{const fig=node('figure');$('mimiCompare').append(fig);addPhoto(fig,filename,'mimiCompare'+i,label);fig.append(node('figcaption','',label));});
  addPhoto($('mimiScoutPhoto'),'18-scout.webp','mimiScout','Tu Promesa Scout');
  addPhoto($('mimiHandPhoto'),'25-de-la-mano.webp','mimiHand','Siempre de la mano');
  $('mimiScoutWish').addEventListener('click',()=>{$('mimiScoutMessage').textContent='Por muchas más aventuras en nuestra familia Scout, mi amor. ¡Siempre lista! ♡';burstAt($('mimiScoutWish'),25);});
