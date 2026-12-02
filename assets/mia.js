@@ -1,8 +1,14 @@
 /* Interacciones adicionales del capítulo Mimi */
 (()=>{
- const addPhoto=(host,index,slot)=>{const f=MIMI.frames[index];host.append(photo(slot,'♡',f.label));setPhoto(slot,f.src);};
- [0,9].forEach((index,i)=>{const fig=node('figure');addPhoto(fig,index,'mimiCompare'+i);fig.append(node('figcaption','',i?'Y ahora…':'Cuando eras chiquitita…'));$('mimiCompare').append(fig);setPhoto('mimiCompare'+i,MIMI.frames[index].src);});
- addPhoto($('mimiScoutPhoto'),6,'mimiScout');addPhoto($('mimiHandPhoto'),12,'mimiHand');
+ const addPhoto=(host,filename,slot,label)=>{
+   if(!host)return;
+   host.append(photo(slot,'♡',label));
+   setPhoto(slot,'assets/fotos/mia/'+filename);
+ };
+ const compare=[['01-en-mis-brazos.webp','Cuando eras chiquitita…'],['19-iglesia-actual.webp','Y ahora…']];
+ compare.forEach(([filename,label],i)=>{const fig=node('figure');addPhoto(fig,filename,'mimiCompare'+i,label);fig.append(node('figcaption','',label));$('mimiCompare').append(fig);});
+ addPhoto($('mimiScoutPhoto'),'18-scout.webp','mimiScout','Tu Promesa Scout');
+ addPhoto($('mimiHandPhoto'),'25-de-la-mano.webp','mimiHand','Siempre de la mano');
  $('mimiScoutWish').addEventListener('click',()=>{$('mimiScoutMessage').textContent='Por muchas más aventuras en nuestra familia Scout, mi amor. ¡Siempre lista! ♡';burstAt($('mimiScoutWish'),25);});
  document.querySelectorAll('[data-mimi-answer]').forEach(b=>b.addEventListener('click',()=>{$('mimiQuizAnswer').textContent=b.dataset.mimiAnswer==='nose'?'¡Ya sabía! 😂 Ay, Mimi, te amo.':'¿Segura, Mimi? ¿No me vas a decir «no sé»? 😂';burstAt(b,12);}));
   const visited=new Set();

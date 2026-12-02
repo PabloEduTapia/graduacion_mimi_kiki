@@ -8,9 +8,9 @@ const MIMI = {
       "description": ""
     },
     {
-      "src": "assets/fotos/mia/02-juntos-al-sol.webp",
-      "label": "Juntitos",
-      "title": "Juntitos",
+      "src": "assets/fotos/mia/07-mamadera.webp",
+      "label": "La mamadera",
+      "title": "La mamadera",
       "description": ""
     },
     {
@@ -38,12 +38,6 @@ const MIMI = {
       "description": ""
     },
     {
-      "src": "assets/fotos/mia/07-mamadera.webp",
-      "label": "La mamadera",
-      "title": "La mamadera",
-      "description": ""
-    },
-    {
       "src": "assets/fotos/mia/08-parque-familia.webp",
       "label": "En el parque",
       "title": "En el parque",
@@ -62,6 +56,12 @@ const MIMI = {
       "description": ""
     },
     {
+      "src": "assets/fotos/mia/13-parque-juntos.webp",
+      "label": "Un ratito juntos",
+      "title": "Un ratito juntos",
+      "description": ""
+    },
+    {
       "src": "assets/fotos/mia/11-jardin.webp",
       "label": "Al jardín",
       "title": "Al jardín",
@@ -74,27 +74,27 @@ const MIMI = {
       "description": ""
     },
     {
-      "src": "assets/fotos/mia/13-parque-juntos.webp",
-      "label": "Un ratito juntos",
-      "title": "Un ratito juntos",
-      "description": ""
-    },
-    {
       "src": "assets/fotos/mia/14-caminando.webp",
       "label": "De paseo",
       "title": "De paseo",
       "description": ""
     },
     {
-      "src": "assets/fotos/mia/15-vestido.webp",
-      "label": "Mi Mimi",
-      "title": "Mi Mimi",
+      "src": "assets/fotos/mia/26-cole.webp",
+      "label": "Primer día de clases de este año, con tu hermanita",
+      "title": "Primer día de clases de este año, con tu hermanita",
       "description": ""
     },
     {
       "src": "assets/fotos/mia/16-acto.webp",
       "label": "En el cole",
       "title": "En el cole",
+      "description": ""
+    },
+    {
+      "src": "assets/fotos/mia/15-vestido.webp",
+      "label": "Mi Mimi",
+      "title": "Mi Mimi",
       "description": ""
     },
     {
@@ -116,24 +116,6 @@ const MIMI = {
       "description": ""
     },
     {
-      "src": "assets/fotos/mia/20-egresados.webp",
-      "label": "¡Egresada!",
-      "title": "¡Egresada!",
-      "description": ""
-    },
-    {
-      "src": "assets/fotos/mia/21-acto-toga.webp",
-      "label": "El acto",
-      "title": "El acto",
-      "description": ""
-    },
-    {
-      "src": "assets/fotos/mia/22-toga.webp",
-      "label": "Terminaste la primaria",
-      "title": "Terminaste la primaria",
-      "description": ""
-    },
-    {
       "src": "assets/fotos/mia/23-paseo.webp",
       "label": "Caminando juntos",
       "title": "Caminando juntos",
@@ -152,15 +134,27 @@ const MIMI = {
       "description": ""
     },
     {
-      "src": "assets/fotos/mia/26-cole.webp",
-      "label": "En el cole",
-      "title": "En el cole",
-      "description": ""
-    },
-    {
       "src": "assets/fotos/mia/27-paseo-familia.webp",
       "label": "De paseo con mis amores",
       "title": "De paseo con mis amores",
+      "description": ""
+    },
+    {
+      "src": "assets/fotos/mia/20-egresados.webp",
+      "label": "¡Egresada!",
+      "title": "¡Egresada!",
+      "description": ""
+    },
+    {
+      "src": "assets/fotos/mia/21-acto-toga.webp",
+      "label": "El acto",
+      "title": "El acto",
+      "description": ""
+    },
+    {
+      "src": "assets/fotos/mia/22-toga.webp",
+      "label": "Terminaste la primaria",
+      "title": "Terminaste la primaria",
       "description": ""
     }
   ],
@@ -169,7 +163,7 @@ const MIMI = {
     "Te amo así como sos.",
     "¿Qué hacemos hoy? No sé, jajaja.",
     "¡Siempre lista, mi Mimi!",
-    "¿Una partida de Roblox?",
+    "¿Jugamos Roblox o Minecraft?",
     "Qué orgullo tu Promesa Scout.",
     "Por más anime y noches de pelis juntos.",
     "Te amo, mi bebé."
