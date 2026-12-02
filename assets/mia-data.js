@@ -2,6 +2,12 @@
 const MIMI = {
   "frames": [
     {
+      "src": "assets/fotos/mia/28-bebita.webp",
+      "label": "Mi bebita",
+      "title": "Mi bebita",
+      "description": ""
+    },
+    {
       "src": "assets/fotos/mia/01-en-mis-brazos.webp",
       "label": "Mi bebita, recién nacida",
       "title": "Mi bebita, recién nacida",
