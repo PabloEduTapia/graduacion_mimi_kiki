@@ -446,7 +446,7 @@ const CONFIG = {
     "La dormición que te agarró este último tiempo, jajaja.",
     "Nuestros ratitos comiendo mientras vemos Flash.",
     "Esos recuperatorios diomio, ¡vamos que podés!",
-    "Cuando te interrumpo en medio de una serie y te enojás conmigo, jajaja.",
+    "Cuando te interrumpo en medio de una charla y te enojás conmigo, jajaja.",
     "Todas esas fotos de cuando eras chiquitita. ¡Cómo pasó el tiempo!",
     "¡Nos debemos una salida al tropi dale dale!"
   ],
