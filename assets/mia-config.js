@@ -147,14 +147,14 @@ const CONFIG = {
     },
     {
       "src": "assets/fotos/mia/20-egresados.webp",
-      "label": "Tu buzo de egresada",
-      "title": "Tu buzo de egresada",
+      "label": "Tu viaje de egresada",
+      "title": "Tu viaje de egresada",
       "description": ""
     },
     {
       "src": "assets/fotos/mia/21-acto-toga.webp",
-      "label": "El acto de egresados",
-      "title": "El acto de egresados",
+      "label": "Con tu toga",
+      "title": "Con tu toga",
       "description": ""
     },
     {
@@ -326,14 +326,14 @@ const CONFIG = {
       },
       {
         "src": "assets/fotos/mia/20-egresados.webp",
-        "label": "¡Egresada!",
-        "title": "¡Egresada!",
+        "label": "Tu viaje de egresada",
+        "title": "Tu viaje de egresada",
         "description": ""
       },
       {
         "src": "assets/fotos/mia/21-acto-toga.webp",
-        "label": "El acto",
-        "title": "El acto",
+        "label": "Con tu toga",
+        "title": "Con tu toga",
         "description": ""
       },
       {
